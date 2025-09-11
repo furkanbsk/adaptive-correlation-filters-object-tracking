@@ -48,4 +48,6 @@ Example videos related to basic scripts (clickable thumbnails):
 
 ![Random diamond tracking](../videos/randdiamondtrack.gif)
 
-Original AVIs: [vehicle_tracking_basic_edgebased.avi](../videos/vehicle_tracking_basic_edgebased.avi), [randdiamondtrack.avi](../videos/randdiamondtrack.avi)
+![Robust detection](../videos/robust_detection_20250909_155422.gif)
+
+Original AVIs: [vehicle_tracking_basic_edgebased.avi](../videos/vehicle_tracking_basic_edgebased.avi), [randdiamondtrack.avi](../videos/randdiamondtrack.avi), [robust_detection_20250909_155422.avi](../videos/robust_detection_20250909_155422.avi)
