@@ -44,8 +44,8 @@ For advanced tracking see `../mosse/README.md`.
 ## Videos
 Example videos related to basic scripts (clickable thumbnails):
 
-[![Vehicle tracking (edge-based)](../images/robust_detection.jpg)](../videos/vehicle_tracking_basic_edgebased.avi)
+![Vehicle tracking (edge-based)](../videos/vehicle_tracking_basic_edgebased.gif)
 
-[![Random diamond tracking](../images/diamonddetect1.jpg)](../videos/randdiamondtrack.avi)
+![Random diamond tracking](../videos/randdiamondtrack.gif)
 
-Note: GitHub does not preview AVI inline; click to download/view.
+Original AVIs: [vehicle_tracking_basic_edgebased.avi](../videos/vehicle_tracking_basic_edgebased.avi), [randdiamondtrack.avi](../videos/randdiamondtrack.avi)

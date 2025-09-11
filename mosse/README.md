@@ -40,9 +40,11 @@ Limitations:
 
 ## Videos
 Sample outputs:
-Click to download/view (AVI preview isn’t supported inline on GitHub):
+Rendered inline (GIF); original AVI link provided below:
 
-[![ROI-based MOSSE run](../images/robust_detection.jpg)](../videos/mosse_roi_based_20250910_121555.avi)
+![ROI-based MOSSE run](../videos/mosse_roi_based_20250910_121555.gif)
+
+Original AVI: [mosse_roi_based_20250910_121555.avi](../videos/mosse_roi_based_20250910_121555.avi)
 
 
 
