@@ -42,7 +42,7 @@ Representative examples (click to view full size):
 For advanced tracking see `../mosse/README.md`.
 
 ## Videos
-Example videos related to basic scripts (clickable thumbnails):
+Example videos related to basic scripts :
 
 ![Vehicle tracking (edge-based)](../videos/vehicle_tracking_basic_edgebased.gif)
 
@@ -50,4 +50,4 @@ Example videos related to basic scripts (clickable thumbnails):
 
 ![Robust detection](../videos/robust_detection_20250909_155422.gif)
 
-Original AVIs: [vehicle_tracking_basic_edgebased.avi](../videos/vehicle_tracking_basic_edgebased.avi), [randdiamondtrack.avi](../videos/randdiamondtrack.avi), [robust_detection_20250909_155422.avi](../videos/robust_detection_20250909_155422.avi)
+
