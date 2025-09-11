@@ -40,7 +40,9 @@ Limitations:
 
 ## Videos
 Sample outputs:
-- Selected single ROI-based run: `../videos/mosse_roi_based_20250910_121555.avi`
+Click to download/view (AVI preview isn’t supported inline on GitHub):
+
+[![ROI-based MOSSE run](../images/robust_detection.jpg)](../videos/mosse_roi_based_20250910_121555.avi)
 
 
 

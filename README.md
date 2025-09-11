@@ -18,10 +18,13 @@ See `basics/README.md` for fundamental concepts, and `mosse/README.md` for the M
 3. Inspect produced outputs in the `videos/` folder.
 
 ## Example Images
-Some example processing outputs:
-- `images/cannytest.jpg` – Canny-like edge detection result
-- `images/chirp_correlation.jpg` – Chirp signal correlation demonstration
-- `images/robust_detection.jpg` – Experimental robust detection attempt
+Some example processing outputs (click to view full size):
+
+![Canny edge detection](images/cannytest.jpg)
+
+![Chirp signal correlation](images/chirp_correlation.jpg)
+
+![Robust detection](images/robust_detection.jpg)
 
 ## License / Usage
 Intended for academic learning and research. Please cite or reference if you reuse components.

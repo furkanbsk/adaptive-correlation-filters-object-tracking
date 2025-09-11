@@ -22,10 +22,13 @@ This folder and top-level MATLAB scripts provide examples to understand fundamen
 - `gauss.m`: 2D Gaussian label / target distribution
 
 ## Example Images
-Representative examples:
-- `../images/cannytest.jpg` – Edge detection result
-- `../images/chirp_correlation.jpg` – Chirp signal correlation
-- `../images/robust_detection.jpg` – Experimental detection output
+Representative examples (click to view full size):
+
+![Edge detection result](../images/cannytest.jpg)
+
+![Chirp signal correlation](../images/chirp_correlation.jpg)
+
+![Experimental robust detection](../images/robust_detection.jpg)
 
 ## How to Use
 1. Add repo root to MATLAB path: `addpath(genpath(pwd))`
@@ -39,6 +42,10 @@ Representative examples:
 For advanced tracking see `../mosse/README.md`.
 
 ## Videos
-Example videos related to basic scripts:
-- `../videos/vehicle_tracking_basic_edgebased.avi`
-- `../videos/randdiamondtrack.avi`
+Example videos related to basic scripts (clickable thumbnails):
+
+[![Vehicle tracking (edge-based)](../images/robust_detection.jpg)](../videos/vehicle_tracking_basic_edgebased.avi)
+
+[![Random diamond tracking](../images/diamonddetect1.jpg)](../videos/randdiamondtrack.avi)
+
+Note: GitHub does not preview AVI inline; click to download/view.
