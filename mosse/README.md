@@ -40,11 +40,11 @@ Limitations:
 
 ## Videos
 Sample outputs:
-Rendered inline (GIF); original AVI link provided below:
+
 
 ![ROI-based MOSSE run](../videos/mosse_roi_based_20250910_121555.gif)
 
-Original AVI: [mosse_roi_based_20250910_121555.avi](../videos/mosse_roi_based_20250910_121555.avi)
+
 
 
 
