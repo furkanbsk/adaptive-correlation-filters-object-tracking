@@ -2,7 +2,7 @@
 
 This folder contains **MOSSE (Minimum Output Sum of Squared Error)** correlation filter based object tracking scripts and sample datasets (Surfer, Traffic).
 
-## What is MOSSE? (Brief)
+## What is MOSSE?
 The MOSSE filter maintains and rapidly updates a correlation filter representing the target appearance in the frequency domain to obtain a strong peak each frame.
 
 Core steps:
